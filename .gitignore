@@ -1,0 +1,29 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Sensitive project files
+credentials.json
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
+
+# OS specific files
+.DS_Store
+thumbs.db
